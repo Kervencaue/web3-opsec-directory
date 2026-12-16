@@ -1,0 +1,26 @@
+{
+  "$schema": "../company.schema.json",
+  "id": "syvorn-security",
+  "name": "SYVORN Security",
+  "description": "Smart contract security audits for EVM protocols, covering tokens, token sales and vesting, staking, bridges, access control and exploit paths, founded by Kerven.",
+  "categories": ["smart-contract-audit", "security-review"],
+  "website": "https://syvorn.shardweb.app/security",
+  "pricing": {
+    "model": "fixed",
+    "startingAt": 750,
+    "currency": "USD",
+    "freeTier": false,
+    "notes": "Published audit packages start at $750; final scope and price are agreed before work begins."
+  },
+  "team": { "size": "solo" },
+  "contact": {
+    "email": "syvornai@gmail.com",
+    "bookingUrl": "https://syvorn.shardweb.app/security#contact"
+  },
+  "verification": {
+    "status": "unverified",
+    "lastChecked": "2026-12-16",
+    "sources": ["https://syvorn.shardweb.app/security"]
+  },
+  "tags": ["evm", "smart-contract-audit", "defi", "token", "staking", "bridge", "access-control"]
+}
