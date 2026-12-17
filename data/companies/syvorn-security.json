@@ -7,10 +7,10 @@
   "website": "https://syvorn.shardweb.app/security",
   "pricing": {
     "model": "fixed",
-    "startingAt": 750,
+    "startingAt": 0,
     "currency": "USD",
-    "freeTier": false,
-    "notes": "Published audit packages start at $750; final scope and price are agreed before work begins."
+    "freeTier": true,
+    "notes": "Free scan $0; Protocol $79 fixed; Agency $249 fixed for 5 audit credits with no expiry. Contact via Telegram @kervencaue."
   },
   "team": { "size": "solo" },
   "contact": {
@@ -19,7 +19,7 @@
   },
   "verification": {
     "status": "unverified",
-    "lastChecked": "2026-12-16",
+    "lastChecked": "2026-12-17",
     "sources": ["https://syvorn.shardweb.app/security"]
   },
   "tags": ["evm", "smart-contract-audit", "defi", "token", "staking", "bridge", "access-control"]
